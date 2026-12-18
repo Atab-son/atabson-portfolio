@@ -77,7 +77,7 @@ window.PORTFOLIO_DATA = {
       format: "AI Video Contest · 2026",
       summary:
         "Original concept ad created for a fictional brand from scratch—script, visual direction, and generative motion built end to end.",
-      url: "https://x.com/ATAB_SON",
+      url: "https://x.com/ATAB_SON/status/2113588847497953790?s=20",
       linkLabel: "View on X"
     },
     {
