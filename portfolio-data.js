@@ -45,12 +45,12 @@ window.PORTFOLIO_DATA = {
       linkLabel: "View on X"
     },
     {
-      title: "Flagship Tech Launch Concept",
+      title: " Iphone AD",
       category: "AI Videos",
       format: "AI Concept Film · 2026",
       summary:
         "Sleek hardware reveal built to test lighting, reflections, and seamless camera transitions across modern AI video models.",
-      url: "https://x.com/ATAB_SON",
+      url: "https://x.com/ATAB_SON/status/2121534262281408793",
       linkLabel: "View on X"
     },
     {
