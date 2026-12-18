@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atabson — Multi-Disciplinary Creative Portfolio</title>
+  <meta name="description" content="Portfolio of Atabson — AI videos, video work, educational threads, and storytelling." />
+
+  <!-- Editorial Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Editorial Masthead -->
+  <header class="masthead" id="top">
+    <div class="container masthead-inner">
+      <a href="#top" class="wordmark" id="brand-name">ATABSON</a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#work">Work</a>
+        <a href="#disciplines">What I Do</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a href="#contact" class="availability-pill" id="availability-pill">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span id="availability-text">Open for Projects</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Pure Typographic Editorial Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-meta">
+          <span class="mono-label" id="hero-kicker">MULTI-DISCIPLINARY PORTFOLIO</span>
+          <span class="mono-label" id="hero-edition">EDITION 2026</span>
+        </div>
+
+        <h1 class="hero-headline" id="hero-headline">
+          AI videos, visual craft, and clear writing—built for ideas that deserve attention.
+        </h1>
+
+        <div class="hero-grid">
+          <p class="hero-intro" id="hero-subheadline">
+            A living archive of visual experiments, commercial AI concepts, educational threads, and narrative storytelling.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-primary">Explore Selected Work ↓</a>
+            <div class="hero-quick-links">
+              <a href="https://x.com/ATAB_SON" target="_blank" rel="noopener noreferrer" class="text-link" id="hero-x-link">
+                X (@ATAB_SON) ↗
+              </a>
+              <span class="divider-dot" aria-hidden="true">·</span>
+              <button type="button" class="text-link copy-email-trigger" data-copy-trigger>
+                Copy Gmail
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Auto-populated Discipline Index Strip -->
+        <div class="discipline-strip" id="discipline-strip" aria-label="Portfolio categories overview"></div>
+      </div>
+    </section>
+
+    <!-- Selected Work Section -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="mono-label section-number">01 / SELECTED ARCHIVE</span>
+            <h2 class="section-title">Work &amp; Samples</h2>
+          </div>
+          <p class="section-note">
+            Every sample links directly to its original post on X. Filter by discipline below.
+          </p>
+        </div>
+
+        <!-- Dynamic Category Tabs -->
+        <div class="filter-bar" id="category-tabs" role="tablist" aria-label="Filter work by category"></div>
+
+        <!-- Editorial Work Cards Grid -->
+        <div class="work-grid" id="work-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- What I Do Section (No Pricing) -->
+    <section class="section section-tinted" id="disciplines">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="mono-label section-number">02 / CAPABILITIES</span>
+            <h2 class="section-title">What I Do</h2>
+          </div>
+          <p class="section-note">
+            Equal focus across motion, visual storytelling, and written clarity—available for commissions and collaborations.
+          </p>
+        </div>
+
+        <div class="capabilities-list" id="capabilities-list"></div>
+      </div>
+    </section>
+
+    <!-- Pure Typographic About / Bio Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-layout">
+          <div class="about-sidebar">
+            <span class="mono-label section-number">03 / PROFILE</span>
+            <h2 class="section-title">About Atabson</h2>
+            <blockquote class="editorial-pullquote" id="bio-pullquote">
+              “Curiosity builds the craft; clarity turns it into work people actually remember.”
+            </blockquote>
+          </div>
+
+          <div class="about-body" id="bio-paragraphs"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Contact & Editorial Colophon (Gmail + X Only) -->
+  <footer class="contact-band" id="contact">
+    <div class="container">
+      <div class="contact-top">
+        <div class="contact-lead">
+          <span class="mono-label contact-kicker">04 / INQUIRIES &amp; COLLABORATIONS</span>
+          <h2 class="contact-heading" id="contact-heading">
+            Have a project, story, or concept in mind? Let’s talk.
+          </h2>
+          <p class="contact-subcopy" id="contact-subcopy">
+            Reach out directly via Gmail for project inquiries, creative collaborations, or writing commissions—or follow ongoing work on X.
+          </p>
+        </div>
+
+        <div class="contact-channels">
+          <!-- Gmail Channel -->
+          <div class="channel-card">
+            <span class="mono-label channel-label">DIRECT EMAIL (GMAIL)</span>
+            <a href="mailto:Atabson0000@gmail.com" class="channel-value" id="contact-email-link">
+              Atabson0000@gmail.com
+            </a>
+            <div class="channel-actions">
+              <button type="button" class="btn-contact-copy" id="copy-email-btn" data-copy-trigger>
+                Copy Address
+              </button>
+              <a href="mailto:Atabson0000@gmail.com" class="btn-contact-ghost" id="mailto-btn">
+                Send Email ↗
+              </a>
+            </div>
+          </div>
+
+          <!-- X Channel -->
+          <div class="channel-card">
+            <span class="mono-label channel-label">SOCIAL &amp; LATEST POSTS (X)</span>
+            <a href="https://x.com/ATAB_SON" target="_blank" rel="noopener noreferrer" class="channel-value" id="contact-x-link">
+              @ATAB_SON
+            </a>
+            <div class="channel-actions">
+              <a href="https://x.com/ATAB_SON" target="_blank" rel="noopener noreferrer" class="btn-contact-ghost" id="visit-x-btn">
+                Visit Profile on X ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="colophon">
+        <p id="footer-copy">© 2026 Atabson. Multi-disciplinary creative portfolio.</p>
+        <a href="#top" class="back-to-top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Subtle Copy Confirmation Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    Gmail address copied to clipboard
+  </div>
+
+  <!-- Data file loads first, then the rendering script -->
+  <script src="portfolio-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
