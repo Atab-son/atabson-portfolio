@@ -36,12 +36,12 @@ window.PORTFOLIO_DATA = {
 
   works: [
     {
-      title: "Commercial Spec Concept — Refreshment Brand",
+      title: " PEPSI AD",
       category: "AI Videos",
       format: "AI Spec Ad · 2026",
       summary:
         "High-contrast cinematic product commercial created with generative video workflows—focused on pacing, visual polish, and brand mood.",
-      url: "https://x.com/ATAB_SON",
+      url: "https://x.com/ATAB_SON/status/2121192217247367263?s=20",
       linkLabel: "View on X"
     },
     {
